@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://avenuebrejinx.github.io/baldurs-gate-3-helper/sitemap.xml
